@@ -1,17 +1,47 @@
 {
- "updated": "2026-11-29T18:44+00:00",
+ "updated": "2026-11-30T23:26+00:00",
  "items": [
   {
-   "title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-   "link": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+   "title": "STAT+: BioNTech hires GSK\u2019s top oncology researcher as it tightens focus on cancer drugs",
+   "link": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
    "source": "STAT",
-   "date": "2026-11-27T16:00:54+00:00"
+   "date": "2026-11-30T15:05:28+00:00"
   },
   {
-   "title": "STAT+: FDA approves Cogent\u2019s drug for rare stomach cancer",
-   "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
+   "title": "STAT+: Particle accelerator sales on the rise",
+   "link": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss",
    "source": "STAT",
-   "date": "2026-11-25T20:44:15+00:00"
+   "date": "2026-11-30T14:41:07+00:00"
+  },
+  {
+   "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+   "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-11-30T13:05:02+00:00"
+  },
+  {
+   "title": "Summit shares rebound with frontline lung cancer data",
+   "link": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+   "source": "BioPharma Dive",
+   "date": "2026-11-30T12:22:00-05:00"
+  },
+  {
+   "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
+   "link": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
+   "source": "BioPharma Dive",
+   "date": "2026-11-30T12:05:00-05:00"
+  },
+  {
+   "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+   "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+   "source": "BioPharma Dive",
+   "date": "2026-11-30T10:40:00-05:00"
+  },
+  {
+   "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+   "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-11-30T09:30:00+00:00"
   },
   {
    "title": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
@@ -20,80 +50,38 @@
    "date": "2026-11-25T11:26:00-05:00"
   },
   {
-   "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-   "link": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
-   "source": "BioPharma Dive",
-   "date": "2026-11-25T11:24:00-05:00"
-  },
-  {
-   "title": "Opinion: Washington and Beijing are building walls around biotechnology. That\u2019s the wrong approach",
-   "link": "https://www.statnews.com/2026/11/25/us-china-biotech-race-policy-data/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-11-25T09:30:00+00:00"
-  },
-  {
-   "title": "STAT+: Roche\u2019s potential breast cancer blockbuster drug wins second FDA nod",
-   "link": "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-11-24T14:26:07+00:00"
-  },
-  {
-   "title": "FDA approves BridgeBio muscular dystrophy drug",
-   "link": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
-   "source": "BioPharma Dive",
-   "date": "2026-11-24T11:36:00-05:00"
-  },
-  {
-   "title": "FDA clears Roche\u2019s oral SERD as treatment in early-stage breast cancer",
-   "link": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
-   "source": "BioPharma Dive",
-   "date": "2026-11-24T10:36:00-05:00"
-  },
-  {
-   "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-   "link": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
+   "title": "Labcorp snaps up \u2018select assets\u2019 of MAKO Medical to boost lab, diagnostic offerings",
+   "link": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "Schr\u00f6dinger signs \u20ac22M biologics collab with sequencing automation outfit Enpicom",
-   "link": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
+   "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
+   "link": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "FDA issues noncompliance letters to 2 biotechs over lack of trial data reporting",
-   "link": "https://www.fiercebiotech.com/biotech/fda-issues-noncompliance-letters-biotechs-over-lack-trial-data-reporting",
+   "title": "J&J\u2019s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
+   "link": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "Finnish biotech delivers durable symptom relief in phase 2 birch pollen allergy trial",
-   "link": "https://www.fiercebiotech.com/biotech/desentum-delivers-durable-symptom-relief-phase-2-birch-pollen-allergy-trial",
+   "title": "Summit\u2019s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+   "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
-   "link": "https://www.fiercepharma.com/marketing/flu-season-full-swing-vaccine-makers-gsk-csl-sequiris-and-sanofi-take-shot-boosting-us",
+   "title": "Valneva secures up to $75M defense contract for US supply of vaccine Ixiaro",
+   "link": "https://www.fiercepharma.com/pharma/valneva-secures-75m-defense-contract-us-supply-ixiaro-vaccine",
    "source": "Fierce Pharma",
    "date": null
   },
   {
-   "title": "Bayer to pull kidney blockbuster Kerendia in Germany amid reimbursement dispute",
-   "link": "https://www.fiercepharma.com/pharma/bayer-pulls-kidney-blockbuster-kerendia-german-health-system-amid-pricing-dispute",
-   "source": "Fierce Pharma",
-   "date": null
-  },
-  {
-   "title": "Bristol Myers' Sotyktu posts a hit and a miss in pair of ph. 3 lupus trials",
-   "link": "https://www.fiercepharma.com/pharma/bristol-myers-sotyktu-posts-hit-and-miss-pair-ph-3-lupus-trials",
-   "source": "Fierce Pharma",
-   "date": null
-  },
-  {
-   "title": "Cogent secures 2nd-line approval in rare GI cancer, the first in 20 years",
-   "link": "https://www.fiercepharma.com/pharma/cogent-secures-2nd-line-approval-rare-stomach-cancer-first-20-years",
+   "title": "Bayer commits \u20ac500M to Beijing expansion, ramping up momentum in China",
+   "link": "https://www.fiercepharma.com/pharma/bayer-commits-eur500m-beijing-expansion-ramping-momentum-china",
    "source": "Fierce Pharma",
    "date": null
   }
