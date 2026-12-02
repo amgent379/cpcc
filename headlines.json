@@ -1,6 +1,48 @@
 {
- "updated": "2026-11-30T23:26+00:00",
+ "updated": "2026-12-02T08:02+00:00",
  "items": [
+  {
+   "title": "STAT+: What to know about RFK Jr.\u2019s new picks to lead the FDA",
+   "link": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-01T22:31:54+00:00"
+  },
+  {
+   "title": "Icotyde, J&J\u2019s blockbuster hopeful, shows \u2018compelling\u2019 potential in Crohn\u2019s disease",
+   "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-01T18:15:00-05:00"
+  },
+  {
+   "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
+   "link": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-01T15:27:42+00:00"
+  },
+  {
+   "title": "STAT+: FDA sees Candel\u2019s prostate cancer data as insufficient",
+   "link": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-01T14:09:06+00:00"
+  },
+  {
+   "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+   "link": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-01T12:19:00-05:00"
+  },
+  {
+   "title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
+   "link": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-01T12:13:00-05:00"
+  },
+  {
+   "title": "Sara Brenner again tapped to lead FDA as \u2018acting\u2019 commissioner",
+   "link": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-01T12:03:00-05:00"
+  },
   {
    "title": "STAT+: BioNTech hires GSK\u2019s top oncology researcher as it tightens focus on cancer drugs",
    "link": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
@@ -8,81 +50,27 @@
    "date": "2026-11-30T15:05:28+00:00"
   },
   {
-   "title": "STAT+: Particle accelerator sales on the rise",
-   "link": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-11-30T14:41:07+00:00"
-  },
-  {
-   "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-   "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-11-30T13:05:02+00:00"
-  },
-  {
-   "title": "Summit shares rebound with frontline lung cancer data",
-   "link": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
-   "source": "BioPharma Dive",
-   "date": "2026-11-30T12:22:00-05:00"
-  },
-  {
-   "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
-   "link": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
-   "source": "BioPharma Dive",
-   "date": "2026-11-30T12:05:00-05:00"
-  },
-  {
-   "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-   "link": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
-   "source": "BioPharma Dive",
-   "date": "2026-11-30T10:40:00-05:00"
-  },
-  {
-   "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-   "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-11-30T09:30:00+00:00"
-  },
-  {
-   "title": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
-   "link": "https://www.biopharmadive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875717/",
-   "source": "BioPharma Dive",
-   "date": "2026-11-25T11:26:00-05:00"
-  },
-  {
-   "title": "Labcorp snaps up \u2018select assets\u2019 of MAKO Medical to boost lab, diagnostic offerings",
-   "link": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings",
+   "title": "IQVIA launches AI model to \u2018identify and mitigate risk\u2019 for speedier clinical trial outcomes",
+   "link": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
-   "link": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
+   "title": "Lilly arms itself with multibodies via $1B pact with existing partner Biolojic Design",
+   "link": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "J&J\u2019s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
-   "link": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
+   "title": "Novartis reshuffles top cancer team",
+   "link": "https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "Summit\u2019s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
-   "link": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+   "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
+   "link": "https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
    "source": "Fierce Biotech",
-   "date": null
-  },
-  {
-   "title": "Valneva secures up to $75M defense contract for US supply of vaccine Ixiaro",
-   "link": "https://www.fiercepharma.com/pharma/valneva-secures-75m-defense-contract-us-supply-ixiaro-vaccine",
-   "source": "Fierce Pharma",
-   "date": null
-  },
-  {
-   "title": "Bayer commits \u20ac500M to Beijing expansion, ramping up momentum in China",
-   "link": "https://www.fiercepharma.com/pharma/bayer-commits-eur500m-beijing-expansion-ramping-momentum-china",
-   "source": "Fierce Pharma",
    "date": null
   }
  ]
