@@ -1,11 +1,47 @@
 {
- "updated": "2026-12-02T08:02+00:00",
+ "updated": "2026-12-03T12:41+00:00",
  "items": [
   {
-   "title": "STAT+: What to know about RFK Jr.\u2019s new picks to lead the FDA",
-   "link": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
+   "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
+   "link": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
    "source": "STAT",
-   "date": "2026-12-01T22:31:54+00:00"
+   "date": "2026-12-03T11:55:00+00:00"
+  },
+  {
+   "title": "STAT+: The fragility of ImmunityBio\u2019s brain tumor survival data",
+   "link": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-03T11:30:00+00:00"
+  },
+  {
+   "title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
+   "link": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-02T12:00:00+00:00"
+  },
+  {
+   "title": "Argenx, with new data, unlocks a second major drug franchise",
+   "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-02T10:42:00-05:00"
+  },
+  {
+   "title": "Cancer specialist CatalYm reloads with $153M",
+   "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-02T09:14:00-05:00"
+  },
+  {
+   "title": "STAT+: Argenx looks to get second drug on the market after positive muscle disease study",
+   "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-02T08:37:31+00:00"
+  },
+  {
+   "title": "Alterome banks $140M in search of a better KRAS drug",
+   "link": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-02T07:00:00-05:00"
   },
   {
    "title": "Icotyde, J&J\u2019s blockbuster hopeful, shows \u2018compelling\u2019 potential in Crohn\u2019s disease",
@@ -14,63 +50,51 @@
    "date": "2026-12-01T18:15:00-05:00"
   },
   {
-   "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
-   "link": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-12-01T15:27:42+00:00"
-  },
-  {
-   "title": "STAT+: FDA sees Candel\u2019s prostate cancer data as insufficient",
-   "link": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-12-01T14:09:06+00:00"
-  },
-  {
-   "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-   "link": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-01T12:19:00-05:00"
-  },
-  {
-   "title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-   "link": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-01T12:13:00-05:00"
-  },
-  {
-   "title": "Sara Brenner again tapped to lead FDA as \u2018acting\u2019 commissioner",
-   "link": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-01T12:03:00-05:00"
-  },
-  {
-   "title": "STAT+: BioNTech hires GSK\u2019s top oncology researcher as it tightens focus on cancer drugs",
-   "link": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-11-30T15:05:28+00:00"
-  },
-  {
-   "title": "IQVIA launches AI model to \u2018identify and mitigate risk\u2019 for speedier clinical trial outcomes",
-   "link": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
+   "title": "Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo",
+   "link": "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "Lilly arms itself with multibodies via $1B pact with existing partner Biolojic Design",
-   "link": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact",
+   "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device",
+   "link": "https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "Novartis reshuffles top cancer team",
-   "link": "https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team",
+   "title": "VDyne picks up $167M to boost valve replacement tech",
+   "link": "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
-   "link": "https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+   "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
+   "link": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal",
    "source": "Fierce Biotech",
+   "date": null
+  },
+  {
+   "title": "Sanofi faces audit after Pfizer clash exposes culture concerns",
+   "link": "https://www.fiercepharma.com/marketing/sanofi-faces-audit-after-pfizer-clash-exposes-culture-concerns",
+   "source": "Fierce Pharma",
+   "date": null
+  },
+  {
+   "title": "Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS",
+   "link": "https://www.fiercepharma.com/pharma/palantir-deploys-ai-tools-5-year-tie-italian-drug-ingredients-maker-fis",
+   "source": "Fierce Pharma",
+   "date": null
+  },
+  {
+   "title": "Apnimed bolsters sleep apnea med launch prep with Eversana's AI-powered platform",
+   "link": "https://www.fiercepharma.com/marketing/apnimed-bolsters-sleep-apnea-med-launch-prep-eversanas-ai-powered-platform",
+   "source": "Fierce Pharma",
+   "date": null
+  },
+  {
+   "title": "WuXi Biologics to add first commercial high-potency plant in Hangzhou site buyout",
+   "link": "https://www.fiercepharma.com/manufacturing/wuxi-biologics-add-first-commercial-high-potency-plant-hangzhou-site-buyout",
+   "source": "Fierce Pharma",
    "date": null
   }
  ]
