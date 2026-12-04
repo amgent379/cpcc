@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-03T12:41+00:00",
+ "updated": "2026-12-04T19:11+00:00",
  "items": [
+  {
+   "title": "STAT+: FDA approves first drug for CNS lymphoma",
+   "link": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-04T17:17:37+00:00"
+  },
+  {
+   "title": "The week in charts: the FDA\u2019s revolving door",
+   "link": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-04T11:09:00-05:00"
+  },
+  {
+   "title": "Google deepens clinical AI push with new open model for developers",
+   "link": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-04T09:10:00-05:00"
+  },
+  {
+   "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+   "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-04T07:41:00-05:00"
+  },
+  {
+   "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
+   "link": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-03T13:15:43+00:00"
+  },
   {
    "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
    "link": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
@@ -14,86 +44,56 @@
    "date": "2026-12-03T11:30:00+00:00"
   },
   {
-   "title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
-   "link": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-12-02T12:00:00+00:00"
-  },
-  {
-   "title": "Argenx, with new data, unlocks a second major drug franchise",
-   "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
+   "title": "Arrowhead details updated data for RNAi obesity drug",
+   "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
    "source": "BioPharma Dive",
-   "date": "2026-12-02T10:42:00-05:00"
+   "date": "2026-12-03T11:16:00-05:00"
   },
   {
-   "title": "Cancer specialist CatalYm reloads with $153M",
-   "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-02T09:14:00-05:00"
-  },
-  {
-   "title": "STAT+: Argenx looks to get second drug on the market after positive muscle disease study",
-   "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-12-02T08:37:31+00:00"
-  },
-  {
-   "title": "Alterome banks $140M in search of a better KRAS drug",
-   "link": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-02T07:00:00-05:00"
-  },
-  {
-   "title": "Icotyde, J&J\u2019s blockbuster hopeful, shows \u2018compelling\u2019 potential in Crohn\u2019s disease",
-   "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-01T18:15:00-05:00"
-  },
-  {
-   "title": "Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo",
-   "link": "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo",
+   "title": "'The Top Line': What went down at London Life Sciences Week?",
+   "link": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device",
-   "link": "https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device",
+   "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
+   "link": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "VDyne picks up $167M to boost valve replacement tech",
-   "link": "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech",
+   "title": "Chutes & Ladders\u2014Biogen vet tapped to steer Alnylam through market challenges",
+   "link": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
-   "link": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal",
+   "title": "\u2018Our partners need help\u2019: Why Blackstone is bankrolling Big Pharmas\u2019 R&D budgets",
+   "link": "https://www.fiercebiotech.com/biotech/our-partners-need-help-why-blackstone-bankrolling-big-pharmas-rd-budgets",
    "source": "Fierce Biotech",
    "date": null
   },
   {
-   "title": "Sanofi faces audit after Pfizer clash exposes culture concerns",
-   "link": "https://www.fiercepharma.com/marketing/sanofi-faces-audit-after-pfizer-clash-exposes-culture-concerns",
+   "title": "EU overhauls drug rules to speed reviews, revamp exclusivity and stimulate innovation",
+   "link": "https://www.fiercepharma.com/pharma/eu-overhauls-drug-rules-speed-reviews-revamp-exclusivity-and-stimulate-innovation",
    "source": "Fierce Pharma",
    "date": null
   },
   {
-   "title": "Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS",
-   "link": "https://www.fiercepharma.com/pharma/palantir-deploys-ai-tools-5-year-tie-italian-drug-ingredients-maker-fis",
+   "title": "Bipartisan push targets US drug costs with biosimilar, manufacturing reforms",
+   "link": "https://www.fiercepharma.com/pharma/lawmakers-push-bipartisan-package-cut-drug-prices-biosimilar-competition-domestic",
    "source": "Fierce Pharma",
    "date": null
   },
   {
-   "title": "Apnimed bolsters sleep apnea med launch prep with Eversana's AI-powered platform",
-   "link": "https://www.fiercepharma.com/marketing/apnimed-bolsters-sleep-apnea-med-launch-prep-eversanas-ai-powered-platform",
+   "title": "Roche boots up response protocols as it becomes latest pharma victim of potential cyberattack",
+   "link": "https://www.fiercepharma.com/pharma/roche-boots-response-protocols-it-becomes-latest-life-sci-victim-potential-cyberattack",
    "source": "Fierce Pharma",
    "date": null
   },
   {
-   "title": "WuXi Biologics to add first commercial high-potency plant in Hangzhou site buyout",
-   "link": "https://www.fiercepharma.com/manufacturing/wuxi-biologics-add-first-commercial-high-potency-plant-hangzhou-site-buyout",
+   "title": "Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer",
+   "link": "https://www.fiercepharma.com/pharma/ono-deciphera-plot-swift-launch-following-1st-fda-approval-rare-brain-cancer",
    "source": "Fierce Pharma",
    "date": null
   }
