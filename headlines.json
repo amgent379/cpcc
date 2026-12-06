@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:49+00:00",
+ "updated": "2026-12-06T18:45+00:00",
  "items": [
   {
    "title": "STAT+: FDA approves first drug for CNS lymphoma",
@@ -50,6 +50,12 @@
    "date": "2026-12-03T11:16:00-05:00"
   },
   {
+   "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+   "link": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+   "source": "Fierce Biotech",
+   "date": null
+  },
+  {
    "title": "'The Top Line': What went down at London Life Sciences Week?",
    "link": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
    "source": "Fierce Biotech",
@@ -68,9 +74,9 @@
    "date": null
   },
   {
-   "title": "\u2018Our partners need help\u2019: Why Blackstone is bankrolling Big Pharmas\u2019 R&D budgets",
-   "link": "https://www.fiercebiotech.com/biotech/our-partners-need-help-why-blackstone-bankrolling-big-pharmas-rd-budgets",
-   "source": "Fierce Biotech",
+   "title": "Calling all rising stars in pharma marketing: Nominations open for Fierce feature series",
+   "link": "https://www.fiercepharma.com/marketing/calling-all-rising-stars-pharma-marketing-nominations-open-fierce-feature-series",
+   "source": "Fierce Pharma",
    "date": null
   },
   {
@@ -88,12 +94,6 @@
   {
    "title": "The Oral GLP-1 Tracker: Foundayo, Wegovy pill face expected Thanksgiving week Rx lull",
    "link": "https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill",
-   "source": "Fierce Pharma",
-   "date": null
-  },
-  {
-   "title": "EU overhauls drug rules to speed reviews, revamp exclusivity and stimulate innovation",
-   "link": "https://www.fiercepharma.com/pharma/eu-overhauls-drug-rules-speed-reviews-revamp-exclusivity-and-stimulate-innovation",
    "source": "Fierce Pharma",
    "date": null
   }
