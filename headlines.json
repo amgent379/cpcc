@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T16:39+00:00",
+ "updated": "2026-12-18T16:19+00:00",
  "items": [
+  {
+   "title": "STAT+: Claude \u2018conjectures\u2019 some very weird biology",
+   "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-18T15:58:05+00:00"
+  },
+  {
+   "title": "This week in charts: Which biotech VCs team up the most?",
+   "link": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-18T10:48:00-05:00"
+  },
+  {
+   "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
+   "link": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-18T10:13:00-05:00"
+  },
+  {
+   "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab\u2019s future",
+   "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-18T06:00:00-05:00"
+  },
   {
    "title": "STAT+: GSK, RA Capital\u2019s China \u2018NewCo\u2019 bet on competing lung disease molecules",
    "link": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss",
@@ -14,40 +38,16 @@
    "date": "2026-12-17T13:59:57+00:00"
   },
   {
+   "title": "Moderna, Merck vaccine shows \u2018early signal\u2019 of activity in bladder cancer",
+   "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-17T12:13:00-05:00"
+  },
+  {
    "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
    "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
    "source": "STAT",
    "date": "2026-12-17T11:45:00+00:00"
-  },
-  {
-   "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
-   "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-17T11:04:00-05:00"
-  },
-  {
-   "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
-   "link": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-12-17T09:30:00+00:00"
-  },
-  {
-   "title": "GSK gains COPD drug in buyout of stealthy startup",
-   "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-16T16:00:00-05:00"
-  },
-  {
-   "title": "Alkermes pops on new data for sleep drug",
-   "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-16T12:14:00-05:00"
-  },
-  {
-   "title": "Xenon bounces back with surprise win in depression study",
-   "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-16T11:50:00-05:00"
   }
  ]
 }
