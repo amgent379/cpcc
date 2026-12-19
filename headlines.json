@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-18T16:19+00:00",
+ "updated": "2026-12-19T15:29+00:00",
  "items": [
+  {
+   "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+   "link": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-18T17:21:39+00:00"
+  },
   {
    "title": "STAT+: Claude \u2018conjectures\u2019 some very weird biology",
    "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
    "source": "STAT",
    "date": "2026-12-18T15:58:05+00:00"
+  },
+  {
+   "title": "Novo to undercut Lilly on price with new obesity drug",
+   "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-18T11:53:00-05:00"
   },
   {
    "title": "This week in charts: Which biotech VCs team up the most?",
@@ -36,18 +48,6 @@
    "link": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
    "source": "STAT",
    "date": "2026-12-17T13:59:57+00:00"
-  },
-  {
-   "title": "Moderna, Merck vaccine shows \u2018early signal\u2019 of activity in bladder cancer",
-   "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
-   "source": "BioPharma Dive",
-   "date": "2026-12-17T12:13:00-05:00"
-  },
-  {
-   "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-   "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-12-17T11:45:00+00:00"
   }
  ]
 }
