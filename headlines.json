@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-30T22:39+00:00",
+ "updated": "2026-12-31T17:56+00:00",
  "items": [
+  {
+   "title": "STAT+: The top medical advances of 2026",
+   "link": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-31T09:30:00+00:00"
+  },
   {
    "title": "STAT+: 3 key issues to watch at the FDA in 2027",
    "link": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
@@ -42,12 +48,6 @@
    "link": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
    "source": "BioPharma Dive",
    "date": "2026-12-22T16:16:00-05:00"
-  },
-  {
-   "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
-   "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-12-22T15:46:59+00:00"
   }
  ]
 }
